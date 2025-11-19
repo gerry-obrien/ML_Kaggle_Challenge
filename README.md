@@ -20,7 +20,7 @@ As a ShopSmart data scientist, your mission is to leverage the available data to
 
 ## Our code
 
-We did feature selection and engineering, testing different solutions against a benchmark. Then we optimized many different models and evaluated best model.
+We did feature selection and engineering, testing different solutions against a benchmark. Then we optimized many different models and evaluated best model. We also built a pipeline for all feature selection and engineering.
 
 ## The report
 
